@@ -160,7 +160,7 @@ h2 { margin: 0; color: #303e4c; font-size: 21px; font-weight: 500; letter-spacin
   min-height: 37px;
   padding: 8px 14px;
   border-bottom: 1px solid #9ba6b0;
-  background: linear-gradient(#9da9b9, #bac4d1 55%, #f3f6fa);
+  background: linear-gradient(#b9c0c8, #d7dce2 55%, #f7f9fb);
   box-shadow: inset 0 1px #fff;
   text-shadow: 0 1px #ffffff;
 }
@@ -170,12 +170,12 @@ h2 { margin: 0; color: #303e4c; font-size: 21px; font-weight: 500; letter-spacin
   position: absolute;
   z-index: -1;
   top: 1px;
-  right: 2px;
-  left: 2px;
+  right: 1px;
+  left: 1px;
   height: 54%;
-  border-radius: 9px 9px 10px 10px / 8px 8px 6px 6px;
-  background: linear-gradient(#fcfdff, #f0f3f7);
-  box-shadow: inset 0 1px #fff, 0 1px 0 #8b98a9;
+  border-radius: 10px 10px 4px 4px / 9px 9px 8px 8px;
+  background: linear-gradient(#fafbfd, #eef1f4);
+  box-shadow: inset 0 1px #fff;
   pointer-events: none;
 }
 .project-titlebar::after {
@@ -183,7 +183,7 @@ h2 { margin: 0; color: #303e4c; font-size: 21px; font-weight: 500; letter-spacin
   position: absolute;
   inset: 0;
   border-radius: 11px 11px 0 0;
-  box-shadow: inset 1px 0 0 #64718480, inset -1px 0 0 #64718480, inset 0 1px 0 #75829573;
+  box-shadow: inset 2px 0 3px #4d58694d, inset -2px 0 3px #4d58694d, inset 0 1px 2px #65718240;
   pointer-events: none;
 }
 h3 { margin: 0; color: #34424f; font-size: 13px; font-weight: 600; letter-spacing: -0.015em; }
