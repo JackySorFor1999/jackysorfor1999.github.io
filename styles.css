@@ -19,7 +19,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-.site-header, main, footer {
+.header-inner, main, footer {
   width: min(880px, calc(100% - 64px));
   margin-inline: auto;
 }
@@ -27,13 +27,33 @@ body {
 a { color: var(--accent); }
 a:focus-visible { outline: 3px solid var(--accent); outline-offset: 5px; }
 
+/* Apple's 2001 Aqua header: fine pinstripes above a silver beveled edge. */
 .site-header {
+  position: relative;
+  border-bottom: 1px solid #969da5;
+  background:
+    repeating-linear-gradient(to bottom, #ffffff80 0 1px, #ffffff00 1px 3px, #7684931c 3px 4px),
+    linear-gradient(to bottom, #fafbfd, #edf0f3 55%, #e3e7ec);
+  box-shadow: inset 0 1px #fff, 0 1px 0 #fff, 0 3px 4px #273f5217;
+}
+
+.site-header::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 5px;
+  background: linear-gradient(#fff, #d7dce1 45%, #bcc3ca 55%, #eef1f4);
+  pointer-events: none;
+}
+
+.header-inner {
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 24px;
-  padding-block: 32px 23px;
-  border-bottom: 1px solid var(--border);
+  padding-block: 18px 21px;
 }
 
 .site-name {
@@ -44,6 +64,7 @@ a:focus-visible { outline: 3px solid var(--accent); outline-offset: 5px; }
   font-size: 15px;
   font-weight: 600;
   letter-spacing: -0.02em;
+  text-shadow: 0 1px #fff;
 }
 
 .aqua-orb {
@@ -118,8 +139,8 @@ footer { margin-top: 43px; padding-block: 20px 30px; border-top: 1px solid var(-
 footer p { margin: 0; }
 
 @media (max-width: 700px) {
-  .site-header, main, footer { width: calc(100% - 40px); }
-  .site-header { padding-block: 22px 18px; }
+  .header-inner, main, footer { width: calc(100% - 40px); }
+  .header-inner { padding-block: 14px 17px; }
   .intro { padding: 66px 0 60px; }
   h1 { font-size: clamp(31px, 7.4vw, 48px); }
   .intro-text { max-width: 390px; font-size: 13px; }
