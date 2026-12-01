@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="Welcome to my personal website on GitHub Pages.">
     <title>My personal website</title>
-    <link rel="stylesheet" href="styles.css?v=5">
+    <link rel="stylesheet" href="styles.css?v=6">
   </head>
   <body>
     <header class="site-header">
@@ -18,38 +18,49 @@
     <main>
       <section class="intro" aria-labelledby="intro-heading">
         <p class="eyebrow">A little space on the internet</p>
-        <h1 id="intro-heading">Hello, I'm Jacky.</h1>
+        <h1 id="intro-heading">Hello, I'm <span>Jacky.</span></h1>
         <p class="intro-text">I build things with hardware and software. This is where I share my projects and what I learn along the way.</p>
       </section>
 
       <section class="projects" aria-labelledby="projects-heading">
-        <h2 id="projects-heading">Projects</h2>
-        <article class="project">
-          <a class="project-link" href="https://github.com/JackySorFor1999/STM32-Air-Drumsticks" aria-labelledby="air-drumsticks-title air-drumsticks-action">
-            <div class="project-art project-art-photo">
-              <img src="assets/air-drumsticks.jpg" width="600" height="800" alt="Two drumsticks wired to an STM32 board with a display and speaker.">
-            </div>
-            <div class="project-copy">
-              <p class="project-type">Embedded · STM32</p>
-              <h3 id="air-drumsticks-title">Air Drumsticks</h3>
-              <p class="project-description">A virtual drum kit that tracks two drumsticks with motion sensors and turns striking gestures into drum sounds.</p>
-            </div>
-            <span class="project-action" id="air-drumsticks-action">View project <span aria-hidden="true">↗</span></span>
-          </a>
-        </article>
-        <article class="project">
-          <a class="project-link" href="https://github.com/JackySorFor1999/ChopTask" aria-labelledby="choptask-title choptask-action">
-            <div class="project-art project-art-app" aria-hidden="true">
-              <img src="assets/choptask-icon.png" width="1024" height="1024" alt="">
-            </div>
-            <div class="project-copy">
-              <p class="project-type">iOS &amp; iPadOS</p>
-              <h3 id="choptask-title">ChopTask</h3>
-              <p class="project-description">An app that breaks PDFs into chapter tasks, tracks reading progress, and connects with Apple Reminders.</p>
-            </div>
-            <span class="project-action" id="choptask-action">View project <span aria-hidden="true">↗</span></span>
-          </a>
-        </article>
+        <div class="projects-heading">
+          <h2 id="projects-heading">Projects</h2>
+          <p>Hardware &amp; software</p>
+        </div>
+        <div class="project-grid">
+          <article class="project">
+            <a class="project-link" href="https://github.com/JackySorFor1999/STM32-Air-Drumsticks" aria-labelledby="air-drumsticks-title air-drumsticks-action">
+              <div class="project-titlebar">
+                <span class="project-mark project-mark-hardware" aria-hidden="true"></span>
+                <h3 id="air-drumsticks-title">Air Drumsticks</h3>
+              </div>
+              <div class="project-art project-art-photo">
+                <img src="assets/air-drumsticks.jpg" width="600" height="800" alt="Two drumsticks wired to an STM32 board with a display and speaker.">
+              </div>
+              <div class="project-copy">
+                <p class="project-type">Embedded · STM32</p>
+                <p class="project-description">A virtual drum kit that tracks two drumsticks with motion sensors and turns striking gestures into drum sounds.</p>
+              </div>
+              <div class="project-footer"><span class="project-action" id="air-drumsticks-action">View project <span aria-hidden="true">↗</span></span></div>
+            </a>
+          </article>
+          <article class="project">
+            <a class="project-link" href="https://github.com/JackySorFor1999/ChopTask" aria-labelledby="choptask-title choptask-action">
+              <div class="project-titlebar">
+                <span class="project-mark project-mark-app" aria-hidden="true"></span>
+                <h3 id="choptask-title">ChopTask</h3>
+              </div>
+              <div class="project-art project-art-app" aria-hidden="true">
+                <img src="assets/choptask-icon.png" width="1024" height="1024" alt="">
+              </div>
+              <div class="project-copy">
+                <p class="project-type">iOS &amp; iPadOS</p>
+                <p class="project-description">An app that breaks PDFs into chapter tasks, tracks reading progress, and connects with Apple Reminders.</p>
+              </div>
+              <div class="project-footer"><span class="project-action" id="choptask-action">View project <span aria-hidden="true">↗</span></span></div>
+            </a>
+          </article>
+        </div>
       </section>
     </main>
 
